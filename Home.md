@@ -27,3 +27,9 @@ Welcome to the learnjava wiki!
    * java 和spring
    * java 和spring mvc
 
+* 业务
+   * 使用java 和其他工具组合实现业务
+   * 面向对象编程
+   * 设计原则
+   * 设计模式
+
